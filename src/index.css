@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-belion-navy: #0f1f2e;
+  --color-belion-teal: #0e7a72;
+  --color-belion-mint: #b7e7de;
+  --color-belion-aqua: #e8f6f5;
+  --color-belion-slate: #39424c;
+  --color-belion-midteal: #3fb3a6;
+
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-inter);
+  color: var(--color-belion-navy);
+  background-color: #ffffff;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-montserrat);
+}
+
+.font-subheading {
+  font-family: var(--font-poppins);
+}
